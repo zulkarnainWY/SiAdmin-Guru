@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { font-family: var(--font-inter), Inter, system-ui, sans-serif; }
+body { @apply bg-surface text-on-surface antialiased; }
+:focus-visible { outline: 2px solid #166534; outline-offset: 2px; }
+
+/* Cetak A4 */
+@media print {
+  body { background: #fff !important; }
+  .no-print { display: none !important; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+}
